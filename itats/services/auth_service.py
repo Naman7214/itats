@@ -109,6 +109,7 @@ def register_student(
     confirm_password: str,
     department: str | None = None,
     year: str | None = None,
+    electives: list[str] | None = None,
 ) -> AuthResult:
     """Validate and register a new student account with a salted password hash."""
     normalized_roll = roll_no.strip().upper()
@@ -132,6 +133,8 @@ def register_student(
         department=resolved_dept,
         year=resolved_year,
     )
+    if electives:
+        student_repo.assign_electives(conn, student_id, resolved_dept, resolved_year, electives)
     student = student_repo.get_by_id(conn, student_id)
     return AuthResult(ok=True, user=student)
 

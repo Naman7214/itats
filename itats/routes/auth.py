@@ -16,6 +16,7 @@ from flask import (
 
 from itats.db import get_db
 from itats.services import auth_service
+from itats.utils.constants import DEPARTMENTS, YEARS, get_electives_catalog
 from itats.utils.decorators import admin_required, student_required
 
 
@@ -50,6 +51,11 @@ def register_routes(app: Flask) -> None:
 
     @app.route("/register", methods=["GET", "POST"])
     def register():
+        context = {
+            "departments": DEPARTMENTS,
+            "years": YEARS,
+            "electives_catalog": get_electives_catalog(),
+        }
         if request.method == "POST":
             result = auth_service.register_student(
                 get_db(),
@@ -59,14 +65,15 @@ def register_routes(app: Flask) -> None:
                 confirm_password=request.form.get("confirm_password", ""),
                 department=request.form.get("department"),
                 year=request.form.get("year"),
+                electives=request.form.getlist("electives"),
             )
             if not result.ok:
                 flash(result.error or "Registration failed", "error")
-                return render_template("register.html", error=result.error), 400
+                return render_template("register.html", error=result.error, **context), 400
             flash("Registration successful! Please log in.", "success")
             return redirect(url_for("login"))
 
-        return render_template("register.html")
+        return render_template("register.html", **context)
 
     @app.route("/profile")
     @student_required

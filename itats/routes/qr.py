@@ -20,6 +20,7 @@ from flask import (
 
 from itats.db import get_db
 from itats.services import qr_service
+from itats.utils.constants import LECTURE_TIME_SLOTS, get_subjects_by_year
 from itats.utils.decorators import admin_required, student_required
 
 
@@ -30,15 +31,20 @@ def register_routes(app: Flask) -> None:
     @admin_required
     def input():
         department = session.get("admin_dept")
+        subjects_by_year = get_subjects_by_year(department)
 
         if request.method == "POST":
+            year = request.form.get("year", "")
+            subject_code = request.form.get("subject_name", "")
+            lecture_date = request.form.get("date", "")
+            time_slot = request.form.get("time_slot", "")
             result = qr_service.create_lecture_qr(
                 get_db(),
                 department=department,
-                year=request.form.get("year", ""),
-                subject_code=request.form.get("subject_name", ""),
-                lecture_date=request.form.get("date", ""),
-                time_slot=request.form.get("time_slot", ""),
+                year=year,
+                subject_code=subject_code,
+                lecture_date=lecture_date,
+                time_slot=time_slot,
                 teacher_id=int(session["teacher_id"]),
                 instructor_acronym=request.form.get("instructor_info"),
                 secret_key=current_app.config["SECRET_KEY"],
@@ -55,9 +61,21 @@ def register_routes(app: Flask) -> None:
                 "index.html",
                 qr_data=result.qr_data,
                 qr_image=result.qr_image_base64,
+                lecture_meta={
+                    "department": department,
+                    "year": year,
+                    "subject_name": subject_code,
+                    "date": lecture_date,
+                    "time_slot": time_slot,
+                },
             )
 
-        return render_template("input.html", department=department or "Unknown")
+        return render_template(
+            "input.html",
+            department=department or "Unknown",
+            subjects_by_year=subjects_by_year,
+            lecture_time_slots=LECTURE_TIME_SLOTS,
+        )
 
     @app.route("/generate_qr_code")
     @admin_required

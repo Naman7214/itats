@@ -6,6 +6,7 @@ from flask import Flask, jsonify, render_template, request, session
 
 from itats.db import get_db
 from itats.services import attendance_service
+from itats.utils.constants import LECTURE_TIME_SLOTS, get_subjects_by_year
 from itats.utils.decorators import admin_required
 
 
@@ -16,6 +17,11 @@ def register_routes(app: Flask) -> None:
     @admin_required
     def teacher_dashboard():
         department = session.get("admin_dept")
+        common_ctx = {
+            "department": department,
+            "subjects_by_year": get_subjects_by_year(department),
+            "lecture_time_slots": LECTURE_TIME_SLOTS,
+        }
         if request.method == "POST":
             records = attendance_service.get_teacher_records(
                 get_db(),
@@ -29,10 +35,16 @@ def register_routes(app: Flask) -> None:
                 "teacher_dashboard.html",
                 records=records,
                 no_records_found=not records,
-                department=department,
+                selected={
+                    "year": request.form.get("year", "SE"),
+                    "subject_name": request.form.get("subject_name", ""),
+                    "time_slot": request.form.get("time_slot", ""),
+                    "date": request.form.get("date", ""),
+                },
+                **common_ctx,
             )
 
-        return render_template("teacher_dashboard.html", department=department)
+        return render_template("teacher_dashboard.html", selected={}, **common_ctx)
 
     @app.route("/update_attendance", methods=["POST"])
     @admin_required
