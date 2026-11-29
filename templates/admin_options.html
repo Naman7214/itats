@@ -1,293 +1,71 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
+{% block title %}Faculty Dashboard — ITATS{% endblock %}
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
-  <title>Admin Options</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      background-color: #D3E3F1;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-    }
+{% block navbar %}
+  {% include "partials/admin_nav.html" %}
+{% endblock %}
 
-    #container {
-      display: flex;
-      width: 80%;
-      height: 80%;
-      overflow: hidden;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-      border-radius: 10px;
-      overflow: hidden;
-    }
-
-    #left-side {
-      /* flex: 1; */
-      display: flex;
-      background-color: rgb(12, 140, 160);
-      color: white;
-      padding: 20px;
-      width: 50%;
-      box-sizing: border-box;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 48px rgb(0, 0, 0);
-      border-top-right-radius:10px ;
-      border-bottom-right-radius:10px ;
-
-      z-index: 2;
-    }
-
-    #right-side {
-      /* flex: 1; */
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      width: 50%;
-      background-color: white;
-      padding: 20px;
-      box-sizing: border-box;
-    }
-
-    h1 {
-      margin-bottom: 20px;
-    }
-
-    #options {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    button {
-      padding: 15px;
-      /* Increased padding */
-      margin: 10px;
-      width: 250px;
-      /* Increased width */
-      cursor: pointer;
-      box-sizing: border-box;
-      border: none;
-      border-radius: 8px;
-      /* Adjusted border-radius for a slightly rounder appearance */
-      font-size: 18px;
-      /* Adjusted font size */
-    }
-
-
-    #studentcnt {
-      background-color: #4CAF50;
-      color: white;
-    }
-
-    #generateQR {
-      background-color: #8B8000;
-      color: white;
-    }
-    
-    #teacherDashboard {
-      background-color: #2196F3;
-      color: white;
-    }
-    
-    #analytics{
-      background-color: #9000fe;
-      color: white;
-    }
-
-    #summary{
-      background-color : #676b88;
-      color: white;
-    }
-
-    #chat{
-      background-color: #54d7ff;
-      color: white;
-    }
-
-    #adminProfile {
-      background-color: #FF9800;
-      color: white;
-    }
-
-    #adminLogout {
-      background-color: #F44336;
-      color: white;
-      height: 72px;
-    }
-
-    #reset{
-      background-color: #F44336;
-      color: white;
-    }
-
-    .modal {
-      display: none;
-      position: fixed;
-      z-index: 3;
-      left: 0;
-      top: 0;
-      width: 100%;
-      height: 100%;
-      overflow: auto;
-      background-color: rgba(0, 0, 0, 0.9);
-      padding-top: 60px;
-    }
-
-    .modal-content {
-      margin: auto;
-      display: block;
-      width: 80%;
-      max-width: 600px;
-      background-color: #fefefe;
-      padding: 20px;
-      border-radius: 5px;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    }
-
-    #modalClose {
-      color: #ccc;
-      float: right;
-      font-size: 28px;
-      font-weight: bold;
-      cursor: pointer;
-    }
-
-    .modal-header {
-      padding: 2px 16px;
-      background-color: #5cb85c;
-      color: white;
-      border-radius: 5px 5px 0 0;
-    }
-
-    .modal-body {
-      padding: 16px;
-    }
-
-    .button-group {
-      display: flex;
-      justify-content: space-between;
-    }
-
-    .button-group a {
-      width: 48%; /* Adjust width as needed */
-      text-decoration: none;
-    }
-
-    .button-group button {
-      width: 100%;
-    }
-  </style>
-</head>
-
-<body>
-  <div id="container">
-    <div id="left-side">
-      <h1>Welcome {{ name }}!</h1>
+{% block content %}
+<div class="page-container">
+  <div class="page-header">
+    <div>
+      <span class="badge badge-primary">Faculty Control Center</span>
+      <h1 class="page-title" style="margin-top: 0.4rem;">Welcome, {{ name }}</h1>
+      <p class="page-subtitle">Launch live QR attendance sessions, inspect records, and query class analytics.</p>
     </div>
-    <div id="right-side">
-      <div id="options">
-        <button id="generateQR" onclick = redirect()>Generate QR Code</button>
-        <a href="{{ url_for('teacher_dashboard') }}"><button id="teacherDashboard">Teacher Dashboard</button></a>
-        <a href="{{ url_for('studentcnt') }}"><button id="studentcnt">Student Count</button></a>
-        <a href="{{ url_for('analytics') }}"><button id="analytics">Attendance Analytics</button></a>
-        <a href="{{ url_for('attendance_summary_by_student') }}"><button id="summary">Attendance Summary</button></a>
-        <a href="{{url_for('prompt')}}"><button id = "chat">Chat Bot</button></a>
-        <button id="adminProfile" onclick="openAdminProfileModal()">Admin Profile</button>
-        <!-- Grouped buttons -->
-        <div class="button-group">
-          <a href="{{url_for('reset')}}"><button id="reset">Reset Password</button></a>
-          <a href="{{ url_for('admin_logout') }}"><button id="adminLogout">Logout</button></a>
-        </div>
-      </div>
-    </div>
+    <a href="{{ url_for('Check_route') }}" class="btn btn-primary">
+      <i class="fa-solid fa-qrcode"></i> Start Lecture QR
+    </a>
   </div>
 
-  <!-- The Modal -->
-  <div id="profileModal" class="modal">
-    <!-- Modal content -->
-    <div class="modal-content">
-      <span id="modalClose" onclick="closeProfileModal()">&times;</span>
-      <h2>Admin Profile</h2>
-      <div id="modalProfileText">Loading profile...</div>
-    </div>
+  <div class="action-grid">
+    <a href="{{ url_for('Check_route') }}" id="generateQR" class="action-tile">
+      <span class="action-tile-icon"><i class="fa-solid fa-calendar-days"></i></span>
+      <h3>Timetable &amp; Generate QR</h3>
+      <p>Pick a scheduled slot from your department timetable to launch rotating QR attendance.</p>
+    </a>
+
+    <a href="{{ url_for('teacher_dashboard') }}" id="teacherDashboard" class="action-tile">
+      <span class="action-tile-icon" style="background: #e0f2fe; color: #0284c7;"><i class="fa-solid fa-clipboard-check"></i></span>
+      <h3>Teacher Dashboard</h3>
+      <p>View lecture attendance rosters, manually mark students present, and export CSV sheets.</p>
+    </a>
+
+    <a href="{{ url_for('studentcnt') }}" id="studentcnt" class="action-tile">
+      <span class="action-tile-icon" style="background: #ecfdf5; color: #059669;"><i class="fa-solid fa-users"></i></span>
+      <h3>Daily Student Count</h3>
+      <p>Check subject-by-subject present and absent totals for any date and academic year.</p>
+    </a>
+
+    <a href="{{ url_for('analytics') }}" id="analytics" class="action-tile">
+      <span class="action-tile-icon" style="background: #f3e8ff; color: #7e22ce;"><i class="fa-solid fa-chart-line"></i></span>
+      <h3>Attendance Analytics</h3>
+      <p>Visualize weekly attendance trends across Monday–Sunday with interactive charts.</p>
+    </a>
+
+    <a href="{{ url_for('attendance_summary_by_student') }}" id="summary" class="action-tile">
+      <span class="action-tile-icon" style="background: #fef3c7; color: #b45309;"><i class="fa-solid fa-table-cells"></i></span>
+      <h3>Student Summary Matrix</h3>
+      <p>Generate per-student attendance totals across all subjects over a custom date range.</p>
+    </a>
+
+    <a href="{{ url_for('prompt') }}" id="chat" class="action-tile">
+      <span class="action-tile-icon" style="background: #ecfeff; color: #0e7490;"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+      <h3>AI Attendance Assistant</h3>
+      <p>Ask natural-language questions powered by Gemini with read-only SQL execution.</p>
+    </a>
+
+    <button type="button" id="adminProfile" class="action-tile" onclick="openAdminProfileModal()">
+      <span class="action-tile-icon" style="background: #fff7ed; color: #c2410c;"><i class="fa-regular fa-id-badge"></i></span>
+      <h3>Admin Profile</h3>
+      <p>Inspect your faculty account details, department scope, and session status.</p>
+    </button>
+
+    <a href="{{ url_for('reset') }}" id="reset" class="action-tile">
+      <span class="action-tile-icon" style="background: #fef2f2; color: #dc2626;"><i class="fa-solid fa-key"></i></span>
+      <h3>Reset Password</h3>
+      <p>Update your faculty login password securely.</p>
+    </a>
   </div>
-
-  <script>
-
-    function redirect(){
-      window.location.href = "/Check_route"
-
-    }
-    // Function to get admin profile information from the server
-    function getAdminProfile() {
-      var xhr = new XMLHttpRequest();
-      xhr.open("GET", "/admin_profile", true);
-      xhr.onreadystatechange = function () {
-        if (xhr.readyState == 4) {
-          if (xhr.status == 200) {
-            var adminProfile = JSON.parse(xhr.responseText);
-            // Display admin profile information
-            document.getElementById('modalProfileText').innerText = 'Admin: ' + adminProfile.admin_username + ', Dept: ' + adminProfile.admin_dept + ', Class: ' + adminProfile.admin_class;
-          } else {
-            console.error('Failed to retrieve admin profile');
-          }
-        }
-      };
-      xhr.send();
-    }
-
-    // Function to logout the admin
-    function adminLogout() {
-      fetch('/admin_logout')
-        .then(response => response.json())
-        .then(data => {
-          console.log('Logout response:', data); // Log the response for debugging
-
-          if (data.message === 'Admin logged out successfully') {
-            console.log('Redirecting to admin_login...');
-            window.location.href = '/admin_login'; // Redirect to admin_login page on successful logout
-          } else {
-            console.error('Logout failed:', data.message);
-            // Handle any error or display a message to the user
-          }
-        })
-        .catch(error => {
-          console.error('Logout failed:', error);
-          // Handle any error or display a message to the user
-        });
-    }
-
-    // Function to open the admin profile modal
-    function openAdminProfileModal() {
-      getAdminProfile(); // Update admin profile before opening modal
-      var modal = document.getElementById('profileModal');
-      modal.style.display = 'block';
-    }
-
-    // Function to close the admin profile modal
-    function closeProfileModal() {
-      var modal = document.getElementById('profileModal');
-      modal.style.display = 'none';
-    }
-
-    // Initialize the admin profile
-    function initializeAdminProfile() {
-      console.log('Initializing Admin Profile...');
-      getAdminProfile();
-    }
-
-    // Call the initialization function
-    initializeAdminProfile();
-  </script>
-</body>
-
-</html>
+</div>
+{% endblock %}

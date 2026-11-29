@@ -1,0 +1,192 @@
+{% extends "base.html" %}
+{% block title %}{{ department }} {{ year }} Timetable — ITATS{% endblock %}
+
+{% block head_extra %}
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+{% endblock %}
+
+{% block navbar %}
+  {% include "partials/admin_nav.html" %}
+{% endblock %}
+
+{% block content %}
+<div class="page-container">
+  <div class="page-header">
+    <div>
+      <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+        <span class="badge badge-primary">{{ department_name }}</span>
+        <span class="badge badge-muted">{{ year }} Schedule</span>
+      </div>
+      <h1 class="page-title" style="margin-top: 0.4rem;">Class Timetable &amp; QR Launch</h1>
+      <p class="page-subtitle">Click any scheduled lecture cell to prefill and generate a rotating attendance QR code.</p>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+      <div class="year-tabs" role="radiogroup" aria-label="Academic Year">
+        {% for yr in available_years %}
+          <div class="year-tab">
+            <input type="radio" name="timetable" value="{{ yr }}" id="radio_{{ yr }}" {% if yr == year %}checked{% endif %}>
+            <label for="radio_{{ yr }}">{{ yr }}</label>
+          </div>
+        {% endfor %}
+      </div>
+
+      <div style="display: flex; gap: 0.35rem;">
+        {% for dept, prefix in department_prefixes.items() %}
+          <a href="/{{ prefix }}_se_tt" class="btn btn-sm {% if dept == department %}btn-primary{% else %}btn-secondary{% endif %}">
+            {{ dept }}
+          </a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <div class="table-wrap card" style="padding: 0;">
+    <table class="data-table timetable-table">
+      <thead>
+        <tr>
+          <th style="width: 145px;">Time Slot</th>
+          {% for day in weekdays %}
+            <th data-day="{{ day }}" style="text-align: center;">{{ day }}</th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for slot in time_slots %}
+          {% if slot in break_slots %}
+            {% set break_entry = schedule_grid.get((slot, 'Monday')) %}
+            <tr class="tt-break-row">
+              <td class="mono">{{ slot }}</td>
+              <td colspan="{{ weekdays|length }}">
+                <i class="fa-solid fa-mug-hot"></i>
+                {{ break_entry.subject if break_entry and break_entry.subject else 'Break' }}
+              </td>
+            </tr>
+          {% else %}
+            <tr>
+              <td class="mono" style="font-weight: 600; white-space: nowrap;">{{ slot }}</td>
+              {% for day in weekdays %}
+                {% set entry = schedule_grid.get((slot, day)) %}
+                <td>
+                  {% if entry and entry.subject %}
+                    {% set is_elective = entry.subject.startswith('Elective') %}
+                    {% set is_clickable = is_elective or (entry.subject in clickable_subjects) %}
+                    {% if is_clickable %}
+                      <button
+                        type="button"
+                        class="tt-cell-lecture {% if is_elective %}tt-cell-elective{% endif %}"
+                        style="width: 100%;"
+                        data-subject="{{ entry.subject }}"
+                        data-instructor="{{ entry.instructor or '' }}"
+                        data-slot="{{ entry.time_slot }}"
+                        onclick="handleLectureClick(this)"
+                      >
+                        <div style="font-weight: 700; font-size: 0.88rem;">{{ entry.subject }}</div>
+                        {% if entry.instructor %}
+                          <div style="font-size: 0.76rem; color: var(--text-muted);">{{ entry.instructor }}</div>
+                        {% endif %}
+                      </button>
+                    {% else %}
+                      <span class="tt-cell-muted">
+                        {{ entry.subject }}
+                        {% if entry.instructor %}<br><small>{{ entry.instructor }}</small>{% endif %}
+                      </span>
+                    {% endif %}
+                  {% else %}
+                    <span class="tt-cell-muted">—</span>
+                  {% endif %}
+                </td>
+              {% endfor %}
+            </tr>
+          {% endif %}
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const urlPrefix = {{ url_prefix|tojson }};
+  const currentYear = {{ year|tojson }};
+  const electiveGroups = {{ elective_groups|tojson }};
+
+  document.querySelectorAll('input[name="timetable"]').forEach((radio) => {
+    radio.addEventListener("change", () => {
+      window.location.href = `/${urlPrefix}_${radio.value.toLowerCase()}_tt`;
+    });
+  });
+
+  (function highlightCurrentDay() {
+    const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    const today = days[new Date().getDay()];
+    document.querySelectorAll(".timetable-table th[data-day]").forEach((th) => {
+      if (th.dataset.day === today) {
+        th.classList.add("current-day-col");
+      }
+    });
+  })();
+
+  function buildInputUrl(subject, instructor, timeSlot) {
+    const todayIso = new Date().toISOString().split("T")[0];
+    const params = new URLSearchParams({
+      year: currentYear,
+      subject_name: subject,
+      time_slot: timeSlot,
+      date: todayIso,
+    });
+    if (instructor) {
+      params.set("instructor", instructor);
+    }
+    return `/input?${params.toString()}`;
+  }
+
+  function confirmLectureLaunch(subject, instructor, timeSlot) {
+    Swal.fire({
+      title: `Create QR for ${subject}?`,
+      text: `${currentYear} · ${timeSlot}`,
+      icon: "question",
+      showCancelButton: true,
+      confirmButtonColor: "#4f46e5",
+      confirmButtonText: "Proceed to QR Setup",
+    }).then((res) => {
+      if (res.isConfirmed) {
+        window.location.href = buildInputUrl(subject, instructor, timeSlot);
+      }
+    });
+  }
+
+  function handleLectureClick(button) {
+    const course = button.dataset.subject;
+    const instructor = button.dataset.instructor || "";
+    const timeSlot = button.dataset.slot;
+
+    if (course.startsWith("Elective") && electiveGroups[course]) {
+      const options = {};
+      Object.entries(electiveGroups[course]).forEach(([code, info]) => {
+        options[code] = info.label;
+      });
+      Swal.fire({
+        title: `Select subject for ${course}`,
+        input: "select",
+        inputOptions: options,
+        showCancelButton: true,
+        confirmButtonColor: "#4f46e5",
+        confirmButtonText: "Continue",
+        inputValidator: (val) => (!val ? "Please choose an elective subject" : undefined),
+      }).then((res) => {
+        if (res.isConfirmed) {
+          const selected = res.value;
+          const mappedInstructor =
+            (electiveGroups[course][selected] && electiveGroups[course][selected].instructor) || instructor;
+          confirmLectureLaunch(selected, mappedInstructor, timeSlot);
+        }
+      });
+      return;
+    }
+
+    confirmLectureLaunch(course, instructor, timeSlot);
+  }
+</script>
+{% endblock %}

@@ -1,74 +1,77 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
-    <title>QR Attendance System</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background-color: #f0f0f0;
-        }
+{% extends "base.html" %}
+{% block title %}Live Lecture QR — ITATS{% endblock %}
 
-        h1 {
-            color: #333;
-            margin-bottom: 50px;
-        }
+{% block navbar %}
+  {% include "partials/admin_nav.html" %}
+{% endblock %}
 
-        #qrCode {
-            width: 800px;
-            height: 800px;
-            margin-bottom: 50px;
-        }
+{% block content %}
+<div class="page-container">
+  <div class="qr-stage">
+    <div class="card card-elevated">
+      <span class="badge badge-success"><i class="fa-solid fa-rotate"></i> Rotating every 5s</span>
+      <h1 style="margin: 0.75rem 0 0.35rem; font-size: 1.55rem;">QR Attendance System</h1>
 
-        p {
-            color: #777;
-            font-size: 18px;
-        }
+      {% if lecture_meta %}
+        <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1.25rem;">
+          <span class="badge badge-primary">{{ lecture_meta.department }} · {{ lecture_meta.year }}</span>
+          <span class="badge badge-muted">{{ lecture_meta.subject_name }}</span>
+          <span class="badge badge-muted mono">{{ lecture_meta.time_slot }}</span>
+          <span class="badge badge-muted mono">{{ lecture_meta.date }}</span>
+        </div>
+      {% endif %}
 
-        .back-button {
-            background-color: #007bff;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-            cursor: pointer;
-            text-decoration: none;
-            font-size: 16px;
-            margin-top: 20px;
-        }
-    </style>
-</head>
-<body>
-    <h1>QR Attendance System</h1>
-    <img id="qrCode" src="data:image/png;base64,{{ qr_image }}" alt="QR Code">
-    <p>Scan the QR code to mark your attendance.</p>
+      <div class="qr-frame">
+        <img id="qrCode" src="data:image/png;base64,{{ qr_image }}" alt="QR Code">
+      </div>
 
-    <!-- Added button to redirect to admin_options -->
-    <a href="/admin_options" class="back-button">Back to Admin Options</a>
-</body>
+      <p style="margin: 1rem 0 0.25rem; color: var(--text-muted); font-size: 0.94rem;">
+        Scan the QR code from the student portal to mark attendance.
+      </p>
+      <p id="refreshStatus" class="mono" style="margin: 0; font-size: 0.8rem; color: var(--text-soft);">
+        Next token refresh in <span id="countdown">5</span>s
+      </p>
+
+      <div style="margin-top: 1.35rem; display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
+        <a href="{{ url_for('teacher_dashboard') }}" class="btn btn-primary">
+          <i class="fa-solid fa-clipboard-user"></i> View Attendance Roster
+        </a>
+        <a href="{{ url_for('admin_options') }}" class="btn btn-secondary">
+          <i class="fa-solid fa-arrow-left"></i> Back to Admin Options
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
 <script>
-    function updateQRCode() {
-        var img = new Image();
-        img.src = '/qr_image?' + new Date().getTime();
-        document.getElementById('qrCode').src = img.src;
+  let remaining = 5;
+  const countdownEl = document.getElementById("countdown");
+  const qrImg = document.getElementById("qrCode");
+
+  async function refreshQrToken() {
+    try {
+      const resp = await fetch("/generate_qr_code");
+      if (resp.ok) {
+        qrImg.src = `/qr_image?t=${Date.now()}`;
+      }
+    } catch (err) {
+      console.error("Failed to rotate QR code", err);
+    } finally {
+      remaining = 5;
+      countdownEl.textContent = String(remaining);
     }
+  }
 
-    function generateQRCode() {
-        // Call the /generate_qr_code route to generate a new QR code
-        fetch('/generate_qr_code')
-            .then(response => response.text())
-            .then(data => {
-                console.log(data);
-                updateQRCode(); // Update the QR code after generating a new one
-            });
+  setInterval(() => {
+    remaining -= 1;
+    if (remaining <= 0) {
+      refreshQrToken();
+    } else {
+      countdownEl.textContent = String(remaining);
     }
-
-    // Initial call to generate and display the QR code
-    generateQRCode();
-
-    // Set interval to update QR code every 20 seconds
-    setInterval(generateQRCode, 5000);
+  }, 1000);
 </script>
-</html>
+{% endblock %}

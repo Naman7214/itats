@@ -1,263 +1,172 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
+{% block title %}QR Scanner — ITATS{% endblock %}
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>QR Scanner</title>
-  <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
+{% block head_extra %}
   <script src="https://rawgit.com/schmich/instascan-builds/master/instascan.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      background-color: #f0f0f0;
-    }
+{% endblock %}
 
-    h1 {
-      color: #333;
-      margin-bottom: 20px;
-    }
-
-    #preview {
-      width: 100%;
-      max-width: 480px;
-      height: auto;
-      margin: 0 auto;
-      border: 1px solid #ccc;
-    }
-
-    #profile {
-      margin-top: 20px;
-    }
-
-    #profileText {
-      margin-bottom: 10px;
-    }
-
-    #logout,
-    #viewProfile {
-      padding: 10px;
-      margin-top: 10px;
-      width: 150px;
-      cursor: pointer;
-      box-sizing: border-box;
-      display: inline-block;
-    }
-
-    #logout {
-      background-color: #ff4444;
-      color: white;
-      border: none;
-    }
-
-    #viewProfile {
-      background-color: #4CAF50;
-      color: white;
-      border: none;
-    }
-
-    .modal {
-      display: none;
-      position: fixed;
-      z-index: 1;
-      left: 0;
-      top: 0;
-      width: 100%;
-      height: 100%;
-      overflow: auto;
-      background-color: rgba(0, 0, 0, 0.9);
-      padding-top: 60px;
-    }
-
-    .modal-content {
-      margin: auto;
-      display: block;
-      width: 80%;
-      max-width: 600px;
-      background-color: #fefefe;
-      padding: 20px;
-      border-radius: 5px;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    }
-
-    #modalClose {
-      color: #ccc;
-      float: right;
-      font-size: 28px;
-      font-weight: bold;
-      cursor: pointer;
-    }
-
-    .modal-header {
-      padding: 2px 16px;
-      background-color: #5cb85c;
-      color: white;
-      border-radius: 5px 5px 0 0;
-    }
-
-    .modal-body {
-      padding: 16px;
-    }
-  </style>
-</head>
-
-<body>
-  <h1>QR Scanner</h1>
-  <video id="preview"></video>
-  <button id="switchCamera">Switch Camera</button>
-  <div id="profile">
-    <p id="profileText">Loading profile...</p>
-    <button id="viewProfile" onclick="openProfileModal()">View Profile</button>
-    <button id="logout" onclick="logout()">Logout</button>
-  </div>
-
-  <!-- The Modal -->
-  <div id="profileModal" class="modal">
-    <!-- Modal content -->
-    <div class="modal-content">
-      <span id="modalClose" onclick="closeProfileModal()">&times;</span>
-      <h2>User Profile</h2>
-      <div id="modalProfileText">Loading profile...</div>
+{% block navbar %}
+<header class="topbar">
+  <div class="topbar-inner">
+    <span class="brand">
+      <img src="{{ url_for('static', filename='logo.png') }}" alt="ITATS Logo">
+      <span>ITATS Student</span>
+      <span class="badge badge-success mono">{{ session.get('roll_no', '') }}</span>
+    </span>
+    <div class="nav-links">
+      <button type="button" id="viewProfile" class="nav-link" onclick="openProfileModal()">
+        <i class="fa-regular fa-circle-user"></i> Profile
+      </button>
+      <button type="button" id="logout" class="nav-link" style="color: var(--danger);" onclick="logout()">
+        <i class="fa-solid fa-right-from-bracket"></i> Logout
+      </button>
     </div>
   </div>
+</header>
+{% endblock %}
 
-  <script>
-    let scanner;
-let currentCameraIndex = 0;
-let cameras = [];
+{% block content %}
+<div class="page-container" style="max-width: 680px;">
+  <div class="card card-elevated" style="text-align: center;">
+    <span class="badge badge-primary">Camera Attendance</span>
+    <h1 style="margin: 0.6rem 0 0.35rem; font-size: 1.55rem;">QR Scanner</h1>
+    <p id="profileText" style="margin: 0 0 1.15rem; color: var(--text-muted); font-size: 0.92rem;">
+      Loading profile...
+    </p>
 
-function initializeQRScanner() {
-  console.log('Initializing QR scanner...');
-  Instascan.Camera.getCameras().then(function (availableCameras) {
-    cameras = availableCameras;
-    if (cameras.length > 0) {
-      startScanner(cameras[currentCameraIndex]);
-    } else {
-      console.error('No cameras found.');
-      alert('No cameras found. Please ensure your device has a camera.');
-    }
-  }).catch(function (e) {
-    console.error('Error initializing cameras', e);
-  });
-  
-  getUserProfile();  // Load user profile
-}
+    <div style="display: flex; justify-content: center; margin-bottom: 1rem;">
+      <video id="preview" class="scanner-video"></video>
+    </div>
 
-function startScanner(camera) {
-  scanner = new Instascan.Scanner({
-    video: document.getElementById('preview'),
-    mirror: false,
-  });
-  
-  scanner.addListener('scan', function (content) {
-    console.log('QR code detected:', content);
-    sendQRCodeToServer(content);
-  });
-  
-  scanner.start(camera).catch(function (e) {
-    console.error('Error starting scanner', e);
-  });
-}
+    <div style="display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
+      <button type="button" id="switchCamera" class="btn btn-secondary">
+        <i class="fa-solid fa-camera-rotate"></i> Switch Camera
+      </button>
+    </div>
+  </div>
+</div>
 
-function switchCamera() {
-  if (cameras.length > 1) {
-    currentCameraIndex = (currentCameraIndex + 1) % cameras.length;
-    scanner.stop().then(function () {
-      startScanner(cameras[currentCameraIndex]);
+<div id="profileModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="studentProfileTitle">
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <h2 id="studentProfileTitle">Student Profile</h2>
+      <button type="button" class="modal-close" onclick="closeModal('profileModal')" aria-label="Close">&times;</button>
+    </div>
+    <div id="modalProfileText">Loading profile...</div>
+    <div style="margin-top: 1.25rem; display: flex; justify-content: flex-end;">
+      <button type="button" class="btn btn-primary btn-sm" onclick="closeModal('profileModal')">Close</button>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  let scanner = null;
+  let currentCameraIndex = 0;
+  let cameras = [];
+  let lastScannedCode = "";
+  let lastScanTimestamp = 0;
+
+  function startScanner(camera) {
+    scanner = new Instascan.Scanner({
+      video: document.getElementById("preview"),
+      mirror: false,
     });
-  } else {
-    alert('No additional camera to switch to.');
-  }
-}
-
-document.getElementById('switchCamera').addEventListener('click', function() {
-  switchCamera();
-});
-
-    // Function to send the detected QR code to the server
-    function sendQRCodeToServer(qrCode) {
-    console.log('QR code detected:', qrCode);
-    var xhr = new XMLHttpRequest();
-    xhr.open("POST", "/process_qr_code", true);
-    xhr.setRequestHeader("Content-Type", "application/json;charset=UTF-8");
-    xhr.onreadystatechange = function () {
-      if (xhr.readyState == 4 && xhr.status == 200) {
-        var response = JSON.parse(xhr.responseText);
-
-        if (response.message === 'QR code processed successfully') {
-          // Display success message using SweetAlert
-          Swal.fire({
-            position: "center",
-            icon: "success",
-            title: "Attendance marked successfully!",
-            showConfirmButton: false,
-            timer: 1500
-          });
-        } else {
-          // Display error message using SweetAlert
-          Swal.fire({
-            position: "center",
-            icon: "error",
-            title: "Invalid QR code. Your attendance has not been marked.",
-            showConfirmButton: false,
-            timer: 1500
-          });
-        }
+    scanner.addListener("scan", (content) => {
+      const now = Date.now();
+      if (content === lastScannedCode && now - lastScanTimestamp < 2500) {
+        return;
       }
-    };
-    xhr.send(JSON.stringify({ qr_code: qrCode }));
+      lastScannedCode = content;
+      lastScanTimestamp = now;
+      sendQRCodeToServer(content);
+    });
+    scanner.start(camera).catch((err) => console.error("Error starting scanner", err));
   }
 
-
-    function closeProfileModal() {
-      var modal = document.getElementById('profileModal');
-      modal.style.display = 'none';
+  async function initializeQRScanner() {
+    await getUserProfile();
+    try {
+      cameras = await Instascan.Camera.getCameras();
+      if (cameras.length > 0) {
+        startScanner(cameras[currentCameraIndex]);
+      } else {
+        document.getElementById("profileText").innerHTML += " · <em>No camera detected</em>";
+      }
+    } catch (err) {
+      console.error("Error initializing cameras", err);
     }
-
-    function getUserProfile() {
-      var xhr = new XMLHttpRequest();
-      xhr.open("GET", "/profile", true);
-      xhr.onreadystatechange = function () {
-          if (xhr.readyState == 4) {
-              if (xhr.status == 200) {
-                  var profile = JSON.parse(xhr.responseText);
-                  document.getElementById('profileText').innerText = 'Name: ' + profile.username + ', Roll No: ' + profile.roll_no;
-                 // document.getElementById('modalProfileText').innerText = 'Name: ' + profile.username + ', Roll No: ' + profile.roll_no + ', user_ip: ' + profile.ip_address + ' , MAC Address: ' + profile.mac_address;
-                  document.getElementById('modalProfileText').innerText = 'Name: ' + profile.username + ', Roll No: ' + profile.roll_no ;
-              } else {
-                  console.error('Failed to retrieve user profile');
-              }
-          }
-      };
-      xhr.send();
   }
-  
-    
 
-    function logout() {
-      var xhr = new XMLHttpRequest();
-      xhr.open("GET", "/logout", true);
-      xhr.onreadystatechange = function () {
-        if (xhr.readyState == 4 && xhr.status == 200) {
-          window.location.href = '/login';
-        }
-      };
-      xhr.send();
+  document.getElementById("switchCamera").addEventListener("click", () => {
+    if (cameras.length > 1 && scanner) {
+      currentCameraIndex = (currentCameraIndex + 1) % cameras.length;
+      scanner.stop().then(() => startScanner(cameras[currentCameraIndex]));
+    } else {
+      Swal.fire({ icon: "info", title: "Single Camera", text: "No additional camera found." });
     }
+  });
 
-    function openProfileModal() {
-      getUserProfile();  // Update user profile before opening modal
-      var modal = document.getElementById('profileModal');
-      modal.style.display = 'block';
+  async function sendQRCodeToServer(qrCode) {
+    try {
+      const { ok, data } = await fetchJson("/process_qr_code", {
+        method: "POST",
+        headers: { "Content-Type": "application/json;charset=UTF-8" },
+        body: JSON.stringify({ qr_code: qrCode }),
+      });
+
+      if (ok && data.message === "QR code processed successfully") {
+        Swal.fire({
+          position: "center",
+          icon: "success",
+          title: "Attendance marked successfully!",
+          showConfirmButton: false,
+          timer: 1600,
+        });
+      } else {
+        Swal.fire({
+          position: "center",
+          icon: "error",
+          title: data.error || "Invalid or expired QR code.",
+          showConfirmButton: false,
+          timer: 1800,
+        });
+      }
+    } catch (err) {
+      console.error("QR submission error", err);
     }
+  }
 
-    // Call the initialization function
-    initializeQRScanner();
-    console.log('User IP:', "{{ session.get('user_ip') }}");
-  </script>
+  async function getUserProfile() {
+    try {
+      const { ok, data } = await fetchJson("/profile");
+      if (!ok) return;
+      document.getElementById("profileText").textContent =
+        `${data.username} (${data.roll_no})`;
+      document.getElementById("modalProfileText").innerHTML = `
+        <div class="form-grid" style="gap: 0.45rem;">
+          <div><strong>Name:</strong> ${data.username || "—"}</div>
+          <div><strong>Roll No:</strong> <span class="mono">${data.roll_no || "—"}</span></div>
+          <div><strong>Bound Device:</strong> <span class="mono">${data.device_name || "—"}</span></div>
+        </div>
+      `;
+    } catch (err) {
+      console.error("Failed to retrieve user profile", err);
+    }
+  }
 
-</body>
+  function openProfileModal() {
+    getUserProfile();
+    openModal("profileModal");
+  }
 
-</html>
+  async function logout() {
+    await fetch("/logout");
+    window.location.href = "/login";
+  }
+
+  initializeQRScanner();
+</script>
+{% endblock %}
