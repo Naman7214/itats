@@ -1,71 +1,111 @@
-<!-- Updated register.html -->
+{% extends "base.html" %}
+{% block title %}Student Registration — ITATS{% endblock %}
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Registration</title>
-    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background-color: #f0f0f0;
-        }
+{% block content %}
+<main class="auth-wrapper">
+  <div class="auth-card" style="max-width: 480px;">
+    <div class="auth-header">
+      <img src="{{ url_for('static', filename='logo.png') }}" alt="ITATS Logo">
+      <h1>Student Registration</h1>
+      <p>Create your student account for QR attendance</p>
+    </div>
 
-        h1 {
-            color: #333;
-            margin-bottom: 20px;
-        }
+    {% if error %}
+      <div class="alert alert-error">{{ error }}</div>
+    {% endif %}
 
-        form {
-            width: 300px;
-            margin: 0 auto;
-        }
+    <form id="registerForm" method="post" action="{{ url_for('register') }}" class="form-grid">
+      <div class="form-group">
+        <label class="form-label" for="roll_no">Roll Number</label>
+        <input class="form-control mono" type="text" id="roll_no" name="roll_no" placeholder="e.g. TI49" required>
+      </div>
 
-        label {
-            font-size: 18px;
-            display: block;
-            margin-bottom: 8px;
-        }
+      <div class="form-group">
+        <label class="form-label" for="name">Full Name</label>
+        <input class="form-control" type="text" id="name" name="name" placeholder="Full Name" required>
+      </div>
 
-        input {
-            width: 100%;
-            font-size: 16px;
-            padding: 8px;
-            margin-bottom: 15px;
-        }
+      <div class="form-grid-inline">
+        <div class="form-group">
+          <label class="form-label" for="department">Department</label>
+          <select class="form-select" id="department" name="department">
+            {% for dept in departments|default(['IT', 'AInDS', 'Electrical']) %}
+              <option value="{{ dept }}">{{ dept }}</option>
+            {% endfor %}
+          </select>
+        </div>
 
-        button {
-            width: 100%;
-            font-size: 16px;
-            padding: 10px;
-            background-color: #4CAF50;
-            color: white;
-            border: none;
-            cursor: pointer;
-        }
-    </style>
-</head>
-<body>
-    <h1>Student Registration</h1>
-    <form id="registerForm" method="post" action="/register">
-        <label for="roll_no">Roll Number:</label>
-        <input type="text" id="roll_no" name="roll_no" required>
-        <br>
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required>
-        <br>
-        <label for="password">Password:</label>
-        <input type="password" id="password" name="password" required>
-        <br>
-        <label for="confirm_password">Confirm Password:</label>
-        <input type="password" id="confirm_password" name="confirm_password" required>
-        <br>
-        <button type="submit">Register</button>
+        <div class="form-group">
+          <label class="form-label" for="year">Academic Year</label>
+          <select class="form-select" id="year" name="year">
+            {% for yr in years|default(['SE', 'TE', 'BE']) %}
+              <option value="{{ yr }}" {% if yr == 'TE' %}selected{% endif %}>{{ yr }}</option>
+            {% endfor %}
+          </select>
+        </div>
+      </div>
+
+      <div id="electives-section" class="form-group" style="display: none;">
+        <span class="form-label">Electives (if applicable)</span>
+        <div id="electives-list" style="display: flex; flex-wrap: wrap; gap: 0.6rem;"></div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="password">Password (min 6 characters)</label>
+        <input class="form-control" type="password" id="password" name="password" minlength="6" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="confirm_password">Confirm Password</label>
+        <input class="form-control" type="password" id="confirm_password" name="confirm_password" minlength="6" required>
+      </div>
+
+      <button type="submit" class="btn btn-success btn-block">
+        <i class="fa-solid fa-user-plus"></i> Register
+      </button>
     </form>
 
-    <p>Already have an account? <a href="/login">Login here</a>.</p>
-</body>
-</html>
+    <div class="auth-footer">
+      <div>Already have an account? <a href="{{ url_for('login') }}">Login here</a></div>
+      <div style="margin-top: 0.45rem;"><a href="{{ url_for('home') }}">&larr; Back to Home</a></div>
+    </div>
+  </div>
+</main>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const electivesCatalog = {{ electives_catalog|default({})|tojson }};
+  const deptSelect = document.getElementById("department");
+  const yearSelect = document.getElementById("year");
+  const electivesSection = document.getElementById("electives-section");
+  const electivesList = document.getElementById("electives-list");
+
+  function renderElectives() {
+    const dept = deptSelect.value;
+    const year = yearSelect.value;
+    const items = (electivesCatalog[dept] && electivesCatalog[dept][year]) || [];
+    electivesList.innerHTML = "";
+    if (items.length === 0) {
+      electivesSection.style.display = "none";
+      return;
+    }
+    electivesSection.style.display = "flex";
+    items.forEach((code) => {
+      const label = document.createElement("label");
+      label.style.cssText = "display:inline-flex;align-items:center;gap:0.35rem;padding:0.35rem 0.65rem;border:1px solid var(--border-strong);border-radius:8px;cursor:pointer;font-size:0.86rem;";
+      const cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.name = "electives";
+      cb.value = code;
+      label.appendChild(cb);
+      label.appendChild(document.createTextNode(code));
+      electivesList.appendChild(label);
+    });
+  }
+
+  deptSelect.addEventListener("change", renderElectives);
+  yearSelect.addEventListener("change", renderElectives);
+  renderElectives();
+</script>
+{% endblock %}

@@ -1,0 +1,57 @@
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="{{ url_for('admin_options') }}">
+      <img src="{{ url_for('static', filename='logo.png') }}" alt="ITATS Logo">
+      <span>ITATS</span>
+      {% if session.get('admin_dept') %}
+        <span class="badge badge-primary">{{ session.get('admin_dept') }}</span>
+      {% elif session.get('is_super_admin') %}
+        <span class="badge badge-warning">Super Admin</span>
+      {% endif %}
+    </a>
+
+    <nav class="nav-links" aria-label="Faculty Navigation">
+      <a class="nav-link {% if request.endpoint == 'admin_options' %}active{% endif %}" href="{{ url_for('admin_options') }}">
+        <i class="fa-solid fa-house"></i> Home
+      </a>
+      <a class="nav-link" href="{{ url_for('Check_route') }}">
+        <i class="fa-solid fa-qrcode"></i> Timetable & QR
+      </a>
+      <a class="nav-link {% if request.endpoint == 'teacher_dashboard' %}active{% endif %}" href="{{ url_for('teacher_dashboard') }}">
+        <i class="fa-solid fa-clipboard-user"></i> Attendance
+      </a>
+      <a class="nav-link {% if request.endpoint == 'studentcnt' %}active{% endif %}" href="{{ url_for('studentcnt') }}">
+        <i class="fa-solid fa-list-check"></i> Daily Count
+      </a>
+      <a class="nav-link {% if request.endpoint == 'analytics' %}active{% endif %}" href="{{ url_for('analytics') }}">
+        <i class="fa-solid fa-chart-column"></i> Analytics
+      </a>
+      <a class="nav-link {% if request.endpoint == 'attendance_summary_by_student' %}active{% endif %}" href="{{ url_for('attendance_summary_by_student') }}">
+        <i class="fa-solid fa-table"></i> Summary
+      </a>
+      <a class="nav-link {% if request.endpoint == 'prompt' %}active{% endif %}" href="{{ url_for('prompt') }}">
+        <i class="fa-solid fa-sparkles"></i> AI Query
+      </a>
+      <button type="button" class="nav-link" onclick="openAdminProfileModal()">
+        <i class="fa-regular fa-circle-user"></i> {{ session.get('admin_username', 'Profile') }}
+      </button>
+      <a class="nav-link" href="{{ url_for('admin_logout') }}" style="color: var(--danger);">
+        <i class="fa-solid fa-right-from-bracket"></i> Logout
+      </a>
+    </nav>
+  </div>
+</header>
+
+<div id="profileModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <h2 id="profileModalTitle">Faculty Profile</h2>
+      <button type="button" class="modal-close" onclick="closeModal('profileModal')" aria-label="Close">&times;</button>
+    </div>
+    <div id="modalProfileText">Loading profile...</div>
+    <div style="margin-top: 1.25rem; display: flex; justify-content: flex-end; gap: 0.6rem;">
+      <a href="{{ url_for('reset') }}" class="btn btn-secondary btn-sm">Reset Password</a>
+      <button type="button" class="btn btn-primary btn-sm" onclick="closeModal('profileModal')">Close</button>
+    </div>
+  </div>
+</div>
