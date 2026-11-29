@@ -33,6 +33,16 @@ def _configure_logging(app: Flask) -> None:
     app.logger.setLevel(logging.INFO)
 
 
+def _needs_bootstrap(conn) -> bool:
+    table = conn.execute(
+        "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'departments'"
+    ).fetchone()
+    if table is None:
+        return True
+    row = conn.execute("SELECT COUNT(*) FROM departments").fetchone()
+    return row is None or int(row[0]) == 0
+
+
 def create_app(config_override: type[Any] | dict[str, Any] | None = None) -> Flask:
     """Create and configure the ITATS Flask application."""
     app = Flask(
@@ -53,8 +63,9 @@ def create_app(config_override: type[Any] | dict[str, Any] | None = None) -> Fla
     if not app.config.get("SKIP_DB_BOOTSTRAP"):
         conn = open_connection(app.config["DATABASE"])
         try:
-            init_schema(conn)
-            seed_reference_data(conn)
+            if _needs_bootstrap(conn):
+                init_schema(conn)
+                seed_reference_data(conn)
         finally:
             conn.close()
 
