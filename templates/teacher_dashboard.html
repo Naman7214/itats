@@ -1,568 +1,228 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
+{% block title %}Teacher Dashboard — ITATS{% endblock %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Dashboard</title>
-    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
+{% block navbar %}
+  {% include "partials/admin_nav.html" %}
+{% endblock %}
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        /* Navbar styling */
-        nav {
-            background-color: #343a40;
-            color: white;
-            padding: 10px 20px;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            height: 45px;
-        }
-
-        .navbar-brand {
-            color: white;
-            font-size: 1.5em;
-            text-decoration: none;
-        }
-
-        .navbar-brand img {
-            filter: invert();
-            height: 40px;
-            margin-right: 10px;
-        }
-
-        .container {
-            margin-top: 20px;
-            
-        }
-
-        .major{
-            margin:auto;
-            width: 80vw;
-        }
-
-        .border {
-            border: 1px solid black;
-            margin-top: 1rem;
-            padding: 10px;
-        }
-
-        .design {
-            display: flex;
-            gap: 1em;
-            align-items: center;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        label {
-            display: block;
-            margin-bottom: 0.5em;
-        }
-
-        select,
-        input {
-            width: 100%;
-            padding: 8px;
-            margin-bottom: 1em;
-            box-sizing: border-box;
-        }
-
-
-
-
-
-        .topright {
-            background: none;
-            /* Make the background transparent */
-            border: none;
-            /* Remove border */
-            color: white;
-            padding: 10px 20px;
-            cursor: pointer;
-            position: absolute;
-            top: 0;
-            right: 0;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 20px;
-        }
-
-        th,
-        td {
-            border: 1px solid black;
-            padding: 8px;
-            text-align: left;
-        }
-
-        th {
-            background-color: #343a40;
-            color: white;
-        }
-
-        .toggle-button {
-            background-color: #ffc107;
-        }
-
-        .text-center {
-            text-align: center;
-            margin-top: 20px;
-        }
-
-        .btn-primary {
-            background-color: #007bff;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-            cursor: pointer;
-        }
-
-        .btn-success {
-            background-color: #00A300;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-            cursor: pointer;
-        }
-
-
-        .modal {
-            display: none;
-            position: fixed;
-            z-index: 1;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            overflow: auto;
-            background-color: rgba(0, 0, 0, 0.9);
-            padding-top: 60px;
-            text-align: center;
-            justify-content: center;
-        }
-
-        .modal-content {
-            margin: auto;
-            color: black;
-            display: block;
-            width: 80%;
-            max-width: 600px;
-            background-color: #fefefe;
-            padding: 20px;
-            border-radius: 5px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-        }
-
-        #modalClose {
-            color: #ccc;
-            float: right;
-            font-size: 28px;
-            font-weight: bold;
-            cursor: pointer;
-        }
-
-        .modal-header {
-            padding: 2px 16px;
-            background-color: #5cb85c;
-            color: white;
-            border-radius: 5px 5px 0 0;
-        }
-
-        .modal-body {
-            padding: 16px;
-        }
-
-        .info-section {
-            margin-top: 20px;
-            padding: 10px;
-            border: 1px solid #ddd;
-            border-radius: 5px;
-            background-color: #f9f9f9;
-        }
-    
-        .info-item {
-            margin-bottom: 10px;
-        }
-    
-        .yes {
-            color: green;
-            font-weight: bold;
-        }
-    
-        .no {
-            color: red;
-            font-weight: bold;
-        }
-    
-        .table-section {
-            margin-top: 20px;
-        }
-    </style>
-</head>
-
-<body>
-    <nav>
-        <div class="container-fluid">
-
-            <a class="navbar-brand" href="/admin_options">
-                ITATS Dashboard
-            </a>
-            <button class="btn topright" id="adminProfile" onclick="openAdminProfileModal()">
-                <img src="/static/icon-1633249_1280.png" alt="Admin" height="40px" style="filter: invert();">
-            </button>
-            <div id="profileModal" class="modal">
-                <div class="modal-content">
-                    <span id="modalClose" onclick="closeProfileModal()">&times;</span>
-                    <h2>Admin Profile</h2>
-                    <div id="modalProfileText">Loading profile...</div>
-                </div>
-            </div>
-        </div>
-    </nav>
-    <div class="major">
-        <div class="container">
-            <div class="border">
-                <form method="post" action="/teacher_dashboard">
-                    <div class="design">
-                        <div>
-                            <label for="year">Year:</label>
-                            <select id="year" name="year" required>
-                                <option value="SE">SE</option>
-                                <option value="TE">TE</option>
-                                <option value="BE">BE</option>
-                            </select>
-                        </div>
-                        <input type="hidden" id="department" value="{{ department }}">
-                        <div>
-                            <label for="subject_name">Subject Name:</label>
-                            <select id="subject_name" name="subject_name" required class="form-select">
-
-                                <!-- Add more subjects as needed -->
-                            </select>
-                        </div>
-                        <div>
-                            <label for="time_slot">Time Slot:</label>
-                            <select id="time_slot" name="time_slot" required>
-                                <option value="09:00 - 10:00">09:00 - 10:00</option>
-                                <option value="10:00 - 11:00">10:00 - 11:00</option>
-                                <option value="11:15 - 12:15">11:15 - 12:15</option>
-                                <option value="12:15 - 01:00">12:15 - 01:00</option>
-                                <option value="12:15 - 01:15">12:15 - 01:15</option>
-                                <option value="01:00 - 02:00">01:00 - 02:00</option>
-                                <option value="02:00 - 03:00">02:00 - 03:00</option>
-                                <option value="03:00 - 04:00">03:00 - 04:00</option>
-                                <!-- Add more time slots as needed -->
-                            </select>
-                        </div>
-                        <div>
-                            <label for="date">Date:</label>
-                            <input type="date" id="date" name="date" required>
-                        </div>
-                        <div>
-                            <button onclick="" class="btn-success btn">GO</button>
-                        </div>
-
-                    </div>
-                </form>
-            </div>
-        </div>
-        <div class="info-section">
-            {% if records %}
-                <div class="info-item">
-                    <strong>Did the Allocated teacher take the lecture:</strong>
-                    <span class="{% if records[0]['Flag'] == 1 %}yes{% else %}no{% endif %}">
-                        {% if records[0]['Flag'] == 1 %}Yes{% else %}No{% endif %}
-                    </span>
-                </div>
-                <div class="info-item">
-                    <strong>QR Time Generation:</strong> {{ records[0]['QR_time'] }}
-                </div>
-            {% else %}
-                <p>No records found for the specified criteria.</p>
-            {% endif %}
-        </div>
-
-        <div>
-            {% if no_records_found %}
-            <p>No records found for the specified criteria.</p>
-            {% else %}
-
-            <!-- Apply the custom class to the table -->
-            <table class="table table-striped narrow-table">
-                <thead>
-                    <tr>
-                        <th>Roll No</th>
-                        <th>Student Name</th>
-                        <th>Subject</th>
-                        <th>Date</th>
-                        <th>Time</th>
-                        <th>Time of attendance Marked<th
-                        <th>Attendance</th>
-                        <th>Action</th> <!-- Added header for the action column -->
-                    </tr>
-                </thead>
-                <tbody>
-                    {% for record in records %}
-                    <tr>
-                        <td>{{ record['rollno'] }}</td>
-                        <td>{{ record['stdname'] }}</td>
-                        <td>{{ record['subject'] }}</td>
-                        <td>{{ record['date'] }}</td>
-                        <td>{{ record['time'] }}</td>
-                        <td>{{ record['TOS'] }}</td>
-                        <td>{{ record['attendance'] }}</td>
-                        <td>
-                            <!-- Check the attendance value and adjust button text and disabled state accordingly -->
-                            <button class="btn btn-sm {{ 'btn-warning' if record['attendance'] == 0 else 'btn-secondary' }} toggle-button"
-                                    onclick="updateAttendance('{{ record['rollno'] }}', '{{ record['subject'] }}', '{{ record['date'] }}', '{{ record['time'] }}', '{{ record['attendance'] }}')"
-                                    {{ 'disabled' if record['attendance'] == 1 }}>
-                                {{ 'Toggle Attendance' if record['attendance'] == 0 else 'Attendance Marked' }}
-                            </button>
-                        </td>
-                    </tr>
-                    {% endfor %}
-                    </tbody>
-                    
-            </table>
-            {% endif %}
-        </div>
-        <div class="text-center mt-3">
-            <button class="btn btn-primary" onclick="downloadAttendance()">Download Attendance</button>
-        </div>
+{% block content %}
+<div class="page-container">
+  <div class="page-header">
+    <div>
+      <span class="badge badge-primary">{{ department or 'Department' }}</span>
+      <h1 class="page-title" style="margin-top: 0.35rem;">Teacher Attendance Dashboard</h1>
+      <p class="page-subtitle">Filter any conducted lecture session, review scan timestamps, and update attendance.</p>
     </div>
-    </div>
-</body>
+    {% if records %}
+      <button type="button" class="btn btn-primary" onclick="downloadTableAsCsv('.roster-table', 'attendance_sheet.csv', true)">
+        <i class="fa-solid fa-file-csv"></i> Export CSV
+      </button>
+    {% endif %}
+  </div>
 
+  <div class="card" style="margin-bottom: 1.25rem;">
+    <form method="post" action="{{ url_for('teacher_dashboard') }}" class="form-grid-inline">
+      <div class="form-group">
+        <label class="form-label" for="year">Year</label>
+        <select id="year" name="year" required class="form-select">
+          {% for yr in subjects_by_year.keys()|default(['SE', 'TE', 'BE']) %}
+            <option value="{{ yr }}" {% if selected.get('year') == yr %}selected{% endif %}>{{ yr }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="subject_name">Subject</label>
+        <select id="subject_name" name="subject_name" required class="form-select"></select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="time_slot">Time Slot</label>
+        <select id="time_slot" name="time_slot" required class="form-select">
+          {% for slot in lecture_time_slots|default([]) %}
+            <option value="{{ slot }}" {% if selected.get('time_slot') == slot %}selected{% endif %}>{{ slot }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="date">Date</label>
+        <input type="date" id="date" name="date" required class="form-control" value="{{ selected.get('date', '') }}">
+      </div>
+
+      <button type="submit" class="btn btn-success">
+        <i class="fa-solid fa-magnifying-glass"></i> Load Roster
+      </button>
+    </form>
+  </div>
+
+  {% if no_records_found %}
+    <div class="card" style="text-align: center; padding: 2.5rem 1.25rem;">
+      <p style="margin: 0; color: var(--text-muted); font-size: 1rem;">No records found for the specified criteria.</p>
+    </div>
+  {% elif records %}
+    {% set total_count = records|length %}
+    {% set present_count = records|selectattr('attendance', 'equalto', 1)|list|length %}
+    {% set absent_count = total_count - present_count %}
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Total Students</div>
+        <div class="kpi-value" id="kpiTotal">{{ total_count }}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Present</div>
+        <div class="kpi-value" id="kpiPresent" style="color: var(--success);">{{ present_count }}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Absent</div>
+        <div class="kpi-value" id="kpiAbsent" style="color: var(--danger);">{{ absent_count }}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Assigned Faculty</div>
+        <div class="kpi-value" style="font-size: 1.15rem;">
+          {% if records[0]['Flag'] == 1 %}
+            <span class="badge badge-success">Yes</span>
+          {% else %}
+            <span class="badge badge-danger">No (Substitute)</span>
+          {% endif %}
+          <div class="mono" style="margin-top: 0.35rem; font-size: 0.8rem; color: var(--text-soft);">
+            QR at {{ records[0]['QR_time'] }}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="padding: 1rem 1.25rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;">
+      <strong>Attendance Roster</strong>
+      <input
+        type="search"
+        id="rosterSearch"
+        class="form-control"
+        placeholder="Filter by roll no or name..."
+        style="max-width: 280px;"
+        oninput="filterRoster()"
+      >
+    </div>
+
+    <div class="table-wrap card" style="padding: 0;">
+      <table class="data-table roster-table">
+        <thead>
+          <tr>
+            <th>Roll No</th>
+            <th>Student Name</th>
+            <th>Subject</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Scan Time</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for record in records %}
+          <tr data-roll="{{ record['rollno'] }}" data-name="{{ record['stdname'] }}">
+            <td class="mono" style="font-weight: 600;">{{ record['rollno'] }}</td>
+            <td>{{ record['stdname'] }}</td>
+            <td>{{ record['subject'] }}</td>
+            <td class="mono">{{ record['date'] }}</td>
+            <td class="mono">{{ record['time'] }}</td>
+            <td class="mono">{{ record['TOS'] or '—' }}</td>
+            <td class="status-cell">
+              {% if record['attendance'] == 1 %}
+                <span class="badge badge-success">Present (1)</span>
+              {% else %}
+                <span class="badge badge-danger">Absent (0)</span>
+              {% endif %}
+            </td>
+            <td>
+              <button
+                type="button"
+                class="btn btn-sm {{ 'btn-warning' if record['attendance'] == 0 else 'btn-secondary' }}"
+                onclick="markStudentPresent(this, '{{ record['rollno'] }}', '{{ record['subject'] }}', '{{ record['date'] }}', '{{ record['time'] }}')"
+                {% if record['attendance'] == 1 %}disabled{% endif %}
+              >
+                {{ 'Mark Present' if record['attendance'] == 0 else 'Marked' }}
+              </button>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% endif %}
+</div>
+{% endblock %}
+
+{% block scripts %}
 <script>
+  const subjectsByYear = {{ subjects_by_year|default({})|tojson }};
+  const selectedSubject = {{ selected.get('subject_name', '')|tojson }};
+  const yearSelect = document.getElementById("year");
+  const subjectSelect = document.getElementById("subject_name");
 
+  function updateSubjects() {
+    const subjects = subjectsByYear[yearSelect.value] || [];
+    subjectSelect.innerHTML = "";
+    subjects.forEach((subject) => {
+      const option = document.createElement("option");
+      option.value = subject;
+      option.textContent = subject;
+      if (subject === selectedSubject) {
+        option.selected = true;
+      }
+      subjectSelect.appendChild(option);
+    });
+  }
 
-    function updateSubjects() {
-        var yearSelect = document.getElementById('year');
-        var subjectSelect = document.getElementById('subject_name');
-        var department = document.getElementById('department').value;
-    
-        var subjects;
-        if (department === 'IT') {
-            subjects = {
-                'SE': ['DBMS', 'SE', 'EM-3', 'CG', 'PA'],
-                'TE': ['DSBDA', 'CS', 'CC', 'CNS', 'WAD'],
-                'BE': ['SnE', 'DS', 'NLP', 'BT', 'BAI', 'SC']
-            };
-        } 
-        
-        else if(department === "AInDS"){
-            subjects = {
-                'SE': ['STAT', 'DSA', 'IOT', 'MIS', 'SE'],
-                'TE': ['DS', 'CS', 'ANN', 'SMA']
-            };
-        }
-        else {
-            subjects = {
-                'SE': ['PS-1', 'EM-1', 'NA', 'NMCP', 'FMA'],
-                'TE': ['PS-2', 'CADEM', 'CSE', 'EM', 'PSD'],
-                'BE': ['SGP', 'AEDC', 'SG', 'IL', 'PSD']
-            };
-        }
-    
-        var selectedYear = yearSelect.value;
-    
-        subjectSelect.innerHTML = '';
-    
-        subjects[selectedYear].forEach(function(subject) {
-            var option = document.createElement('option');
-            option.value = subject;
-            option.text = subject;
-            subjectSelect.add(option);
-        });
+  yearSelect.addEventListener("change", updateSubjects);
+  document.addEventListener("DOMContentLoaded", () => {
+    updateSubjects();
+    const dateInput = document.getElementById("date");
+    if (!dateInput.value) {
+      dateInput.value = new Date().toISOString().split("T")[0];
     }
-    
-    document.getElementById('year').addEventListener('change', updateSubjects);
-    document.addEventListener('DOMContentLoaded', updateSubjects);
-    
+  });
 
+  function filterRoster() {
+    const query = (document.getElementById("rosterSearch").value || "").toLowerCase();
+    document.querySelectorAll(".roster-table tbody tr").forEach((row) => {
+      const roll = (row.dataset.roll || "").toLowerCase();
+      const name = (row.dataset.name || "").toLowerCase();
+      row.style.display = roll.includes(query) || name.includes(query) ? "" : "none";
+    });
+  }
 
+  async function markStudentPresent(button, rollno, subject, date, time) {
+    button.disabled = true;
+    try {
+      const { ok, data } = await fetchJson("/update_attendance", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ rollno, subject, date, time, attendance: "1" }),
+      });
+      if (!ok || data.error) {
+        button.disabled = false;
+        alert(data.error || "Could not update attendance.");
+        return;
+      }
 
-    function updateAttendance(rollno, subject, date, time, currentAttendance) {
-        event.preventDefault(); // Prevent default form submission
-    
-        // Toggle the attendance status
-        var newAttendance = currentAttendance === '0' ? '1' : '0';
-    
-        fetch('/update_attendance', {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json',
-            },
-            body: JSON.stringify({
-                rollno: rollno,
-                subject: subject,
-                date: date,
-                time: time,
-                attendance: newAttendance,
-            }),
-        })
-        .then(response => response.json())
-        .then(data => {
-            console.log(data);
-            // Update the UI directly
-            updateTableRow(rollno, newAttendance);
-        })
-        .catch(error => {
-            console.error('Error:', error);
-        });
+      const row = button.closest("tr");
+      const statusCell = row.querySelector(".status-cell");
+      statusCell.innerHTML = '<span class="badge badge-success">Present (1)</span>';
+      button.textContent = "Marked";
+      button.className = "btn btn-sm btn-secondary";
+
+      const presentEl = document.getElementById("kpiPresent");
+      const absentEl = document.getElementById("kpiAbsent");
+      if (presentEl && absentEl) {
+        presentEl.textContent = String(Number(presentEl.textContent) + 1);
+        absentEl.textContent = String(Math.max(0, Number(absentEl.textContent) - 1));
+      }
+    } catch (err) {
+      console.error("Failed to update attendance", err);
+      button.disabled = false;
     }
-    
-    function updateAttendance(rollno, subject, date, time, currentAttendance) {
-        event.preventDefault(); // Prevent default form submission
-    
-        // Only toggle the attendance if currentAttendance is '0'
-        if (currentAttendance === '0') {
-            var newAttendance = '1'; // Set newAttendance to '1' as we only allow marking as present
-    
-            fetch('/update_attendance', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                },
-                body: JSON.stringify({
-                    rollno: rollno,
-                    subject: subject,
-                    date: date,
-                    time: time,
-                    attendance: newAttendance,
-                }),
-            })
-            .then(response => response.json())
-            .then(data => {
-                console.log(data);
-                // Update the UI directly to reflect the new attendance status
-                updateTableRowDirectly(rollno, newAttendance);
-            })
-            .catch(error => {
-                console.error('Error:', error);
-            });
-        } else {
-            alert('Attendance already marked as present. Cannot toggle back to absent.');
-        }
-    }
-    
-    function updateTableRowDirectly(rollno, newAttendance) {
-        var rows = document.querySelectorAll('table tbody tr');
-        rows.forEach(row => {
-            var rollCell = row.querySelector('td:first-child');
-            if (rollCell && rollCell.textContent === rollno) {
-                // Update the attendance cell
-                var attendanceCell = row.querySelector('td:nth-child(7)');
-                attendanceCell.textContent = newAttendance === '1' ? '1' : '0';
-    
-                // Update the button text and state
-                var toggleButton = row.querySelector('td:last-child button');
-                if (newAttendance === '1') {
-                    toggleButton.textContent = 'Attendance Marked';
-                    toggleButton.className = 'btn btn-sm btn-secondary toggle-button'; // Change the button class if needed
-                    toggleButton.disabled = true; // Disable the button
-                } else {
-                    toggleButton.textContent = 'Toggle Attendance';
-                    toggleButton.className = 'btn btn-sm btn-warning toggle-button'; // Reset the button class if needed
-                    toggleButton.disabled = false; // Enable the button
-                }
-            }
-        });
-    }
-    
-    
-    
-    
-
-    function getAdminProfile() {
-        var xhr = new XMLHttpRequest();
-        xhr.open("GET", "/admin_profile", true);
-        xhr.onreadystatechange = function () {
-            if (xhr.readyState == 4) {
-                if (xhr.status == 200) {
-                    var adminProfile = JSON.parse(xhr.responseText);
-
-                    // Display admin profile information
-                    document.getElementById('modalProfileText').innerText = 'Admin: ' + adminProfile.admin_username + ', Dept: ' + adminProfile.admin_dept + ', Class: ' + adminProfile.admin_class;
-                } else {
-                    console.error('Failed to retrieve admin profile');
-                }
-            }
-        };
-        xhr.send();
-    }
-
-    // Function to open the admin profile modal
-    function openAdminProfileModal() {
-        getAdminProfile();  // Update admin profile before opening modal
-        var modal = document.getElementById('profileModal');
-        modal.style.display = 'block';
-    }
-
-    // Function to close the admin profile modal
-    function closeProfileModal() {
-        var modal = document.getElementById('profileModal');
-        modal.style.display = 'none';
-    }
-
-    // Initialize the admin profile
-    function initializeAdminProfile() {
-        console.log('Initializing Admin Profile...');
-        getAdminProfile();
-    }
-    function downloadAttendance() {
-        // Get the table data
-        var table = document.querySelector('.narrow-table');
-        var rows = Array.from(table.querySelectorAll('tr'));
-
-        // Create a CSV content
-        var csvContent = '';
-
-        // Iterate through rows and columns
-        rows.forEach(function (row, rowIndex) {
-            var columns = Array.from(row.querySelectorAll('td, th'));
-
-            // Skip the action column (last column)
-            if (rowIndex > 0) {
-                columns.pop();
-            }
-
-            var rowArray = columns.map(function (column) {
-                // Format date cells to prevent ######### issue
-                return (column.cellIndex === 3) ? formatExcelDate(column.innerText) : column.innerText;
-            });
-
-            csvContent += rowArray.join(',') + '\n';
-        });
-
-        // Create a blob and initiate download
-        var blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
-        var link = document.createElement("a");
-        link.href = URL.createObjectURL(blob);
-        link.download = "attendance_sheet.csv";
-        document.body.appendChild(link);
-        link.click();
-    }
-
-    // Function to format date cells for CSV
-    function formatExcelDate(dateString) {
-        var date = new Date(dateString);
-        return date.toLocaleDateString('en-US', { year: 'numeric', month: '2-digit', day: '2-digit' });
-    }
-
-
-    // Call the initialization function
-    initializeAdminProfile();
+  }
 </script>
-
-</html>
+{% endblock %}
