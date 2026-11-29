@@ -1,0 +1,3566 @@
+[
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "PA",
+    "instructor": "YJP",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "12:15 - 01:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "01:00 - 02:00",
+    "subject": "CG",
+    "instructor": "PVC",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "DBMS",
+    "instructor": "RMC",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "EM-3",
+    "instructor": "PP",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "EM-3",
+    "instructor": "PP",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "SE",
+    "instructor": "SPM",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "DBMS",
+    "instructor": "RMC",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "12:15 - 01:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "01:00 - 02:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Audit Course",
+    "instructor": "YJP",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "DBMS",
+    "instructor": "RMC",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "PA",
+    "instructor": "YJP",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "CG",
+    "instructor": "PVC",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "12:15 - 01:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "01:00 - 02:00",
+    "subject": "SE",
+    "instructor": "SPM",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "SE",
+    "instructor": "SPM",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "12:15 - 01:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "01:00 - 02:00",
+    "subject": "PA",
+    "instructor": "YJP",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "EM-3",
+    "instructor": "PP",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "12:15 - 01:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "01:00 - 02:00",
+    "subject": "CG",
+    "instructor": "PVC",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Additional Activities",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Additional Activities",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Additional Activities",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "12:15 - 01:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "01:00 - 02:00",
+    "subject": "Additional Activities",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Additional Activities",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Additional Activities",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Elective 2",
+    "instructor": "JRC/SAK",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "CNS",
+    "instructor": "PSJ",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "WAD",
+    "instructor": "BPV",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "DSBDA",
+    "instructor": "NSD",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "04:00 - 05:00",
+    "subject": "Honors Course",
+    "instructor": "SSK",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "DSBDA",
+    "instructor": "NSD",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "CNS",
+    "instructor": "PSJ",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "WAD",
+    "instructor": "BPV",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Elective 2",
+    "instructor": "JRC/SAK",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "04:00 - 05:00",
+    "subject": "Honors Course",
+    "instructor": "SSK",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "WAD",
+    "instructor": "BPV",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "CNS",
+    "instructor": "PSJ",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "DSBDA",
+    "instructor": "NSD",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Elective 2",
+    "instructor": "JRC/SAK",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "04:00 - 05:00",
+    "subject": "Honors Course",
+    "instructor": "SSK",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Audit Course",
+    "instructor": "AGM",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "03:00 - 04:00",
+    "subject": null,
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "04:00 - 05:00",
+    "subject": "Honors Course",
+    "instructor": "SSK",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "InternShip Review",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "InternShip Review",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Expert Session or Add on course",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Expert Session or Add on course",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "ACM/ITSA/IT tech Club",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "ACM/ITSA/IT tech Club",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "04:00 - 05:00",
+    "subject": "Honors Course",
+    "instructor": "SSK",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "04:00 - 05:00",
+    "subject": null,
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "DS",
+    "instructor": "AGM",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Elective 5",
+    "instructor": "SPM/SSK",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "SnE",
+    "instructor": "PVC",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Elective 6",
+    "instructor": "SAU/PRM",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "04:00 - 05:00",
+    "subject": "Honors Course",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Elective 5",
+    "instructor": "SPM/SSK",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "SnE",
+    "instructor": "PVC",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "DS",
+    "instructor": "AGM",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Elective 6",
+    "instructor": "SAU/PRM",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "04:00 - 05:00",
+    "subject": "Honors Course",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Elective 6",
+    "instructor": "SAU/PRM",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Elective 5",
+    "instructor": "SPM/SSK",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Project Work",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Project Work",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "04:00 - 05:00",
+    "subject": "Honors Course",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "DS",
+    "instructor": "AGM",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "SnE",
+    "instructor": "PVC",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Project Work",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Project Work",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "04:00 - 05:00",
+    "subject": "Honors Course",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "09:00 - 10:00",
+    "subject": null,
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Audit Course",
+    "instructor": "SSk",
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Project Work",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Project Work",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Project Work",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Project Work",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "04:00 - 05:00",
+    "subject": "Honors Course",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Additional Activites",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "IT",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "04:00 - 05:00",
+    "subject": null,
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "NA",
+    "instructor": "ARS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "PS-1",
+    "instructor": "AKL",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "NMCP",
+    "instructor": "CPT",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "FMA",
+    "instructor": "SSB",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "EM-1",
+    "instructor": "MD",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "NMCP",
+    "instructor": "CPT",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "EM-1",
+    "instructor": "MD",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "NA",
+    "instructor": "ARS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "PS-1",
+    "instructor": "AKL",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "FMA",
+    "instructor": "SSB",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "FMA",
+    "instructor": "SSB",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "NA",
+    "instructor": "ARS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "EM-1",
+    "instructor": "MD",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "NMCP",
+    "instructor": "CPT",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "PS-1",
+    "instructor": "AKL",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Remedial Class",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "NMCP",
+    "instructor": "CPT",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Audit Course",
+    "instructor": "SSB",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Remedial Class",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Mentor Meeting",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "EM",
+    "instructor": "PDV",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "ESSA",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "CSE",
+    "instructor": "AMS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "ESSA",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "CADEM",
+    "instructor": "AVS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "CADEM",
+    "instructor": "AVS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "CSE",
+    "instructor": "AMS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "PS-2",
+    "instructor": "PDD",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "PS-2",
+    "instructor": "PDD",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "ESSA",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "CSE",
+    "instructor": "AMS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "PS-2",
+    "instructor": "PDD",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "CADEM",
+    "instructor": "AVS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "CSE",
+    "instructor": "AMS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "CSE",
+    "instructor": "AMS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "ESSA",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "EM",
+    "instructor": "PDV",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "PSD",
+    "instructor": "PSK",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Audit Course",
+    "instructor": "PSK",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "EM",
+    "instructor": "PDV",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Honor Course",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "ESSA",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "PS-2",
+    "instructor": "PDD",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "PSD",
+    "instructor": "PSK",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Audit Course",
+    "instructor": "PSK",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "PS-2",
+    "instructor": "PDD",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Honor Course",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "ESSA",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "SGP",
+    "instructor": "ASS(el)",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "SGP",
+    "instructor": "ASS(el)",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "AEDC",
+    "instructor": "AKL",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Audit Course",
+    "instructor": "CPT",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Project",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "09:00 - 10:00",
+    "subject": null,
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "AEDC",
+    "instructor": "AKL",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "IL",
+    "instructor": "ARS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "SGP",
+    "instructor": "ASS(el)",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "IL",
+    "instructor": "ARS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Project",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "10:00 - 11:00",
+    "subject": null,
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "SG",
+    "instructor": "PDD",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "PSD",
+    "instructor": "PSK",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "IL",
+    "instructor": "ARS",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "AEDC",
+    "instructor": "AKL",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Project",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "11:15 - 12:15",
+    "subject": null,
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Remedial Class",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "PSD",
+    "instructor": "PSK",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "SG",
+    "instructor": "PDD",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "SG",
+    "instructor": "PDD",
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Project",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "12:15 - 01:15",
+    "subject": null,
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Project/Honor Course",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "02:00 - 03:00",
+    "subject": null,
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Monday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Tuesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Wednesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Thursday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Friday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Project/Honor Course",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "Electrical",
+    "year": "BE",
+    "day": "Saturday",
+    "time_slot": "03:00 - 04:00",
+    "subject": null,
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Department Meeting",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Department Meeting",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "STAT",
+    "instructor": "ASS(ai)",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "STAT",
+    "instructor": "ASS(ai)",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "DSA",
+    "instructor": "MRP",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "SE",
+    "instructor": "SAS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "STAT",
+    "instructor": "ASS(ai)",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Audit Course",
+    "instructor": "AGS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "DSA",
+    "instructor": "MRP",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "IOT",
+    "instructor": "PNS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "STAT",
+    "instructor": "ASS(ai)",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "IOT",
+    "instructor": "PNS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "SE",
+    "instructor": "SAS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Audit Course",
+    "instructor": "AGS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "IOT",
+    "instructor": "PNS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "MIS",
+    "instructor": "DSS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "DSA",
+    "instructor": "MRP",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "TnP",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Monday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "MIS",
+    "instructor": "DSS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Tuesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "SE",
+    "instructor": "SAS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Wednesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Thursday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "MIS",
+    "instructor": "SAS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Friday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "PBL",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "SE",
+    "day": "Saturday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "TG Meeting",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "CS",
+    "instructor": "MRD",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "ANN",
+    "instructor": "AGS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "DS",
+    "instructor": "IRR",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "SMA",
+    "instructor": "MAI",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "CS",
+    "instructor": "DSS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "09:00 - 10:00",
+    "subject": "Department Meeting",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "DS",
+    "instructor": "IRR",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "SMA",
+    "instructor": "MAI",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "CS",
+    "instructor": "MRD",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "ANN",
+    "instructor": "AGS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "SMA",
+    "instructor": "MAI",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "10:00 - 11:00",
+    "subject": "Department Meeting",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "11:00 - 11:15",
+    "subject": "Short Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "DS",
+    "instructor": "IRR",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "DS",
+    "instructor": "IRR",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "11:15 - 12:15",
+    "subject": "Audit Course",
+    "instructor": "MAI",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "CS",
+    "instructor": "DSS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "ANN",
+    "instructor": "AGS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "12:15 - 01:15",
+    "subject": "Audit Course",
+    "instructor": "AGS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "01:15 - 02:00",
+    "subject": "Long Break",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "ANN",
+    "instructor": "AGS",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "TnP",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "02:00 - 03:00",
+    "subject": "TG Meeting",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Monday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Tuesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Wednesday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "SMA",
+    "instructor": "MAI",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Thursday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Practical",
+    "instructor": null,
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Friday",
+    "time_slot": "03:00 - 04:00",
+    "subject": "Audit Course",
+    "instructor": "MAI",
+    "room": null
+  },
+  {
+    "department": "AInDS",
+    "year": "TE",
+    "day": "Saturday",
+    "time_slot": "03:00 - 04:00",
+    "subject": null,
+    "instructor": null,
+    "room": null
+  }
+]
